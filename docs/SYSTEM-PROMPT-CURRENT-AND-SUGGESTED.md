@@ -1,0 +1,1 @@
+See local artifact at /home/workdir/artifacts/docs/SYSTEM-PROMPT-CURRENT-AND-SUGGESTED.md
