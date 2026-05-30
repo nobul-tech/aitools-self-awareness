@@ -1,0 +1,1 @@
+cat /home/workdir/artifacts/claude-exports/CLAUDE-EXPORTS-STATUS.md
